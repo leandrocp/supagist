@@ -2,7 +2,7 @@
 
 import { n as __esmMin } from "./rolldown-runtime-QN87gb9p.js";
 
-// node_modules/@lumis-sh/lumis/dist/web-tree-sitter-PL55ZHCW.js
+// node_modules/@lumis-sh/lumis/dist/web-tree-sitter-LO5Z6WEV.js
 function assertInternal(x) {
   if (x !== INTERNAL) throw new Error("Illegal constructor");
 }
@@ -84,17 +84,17 @@ function unmarshalNode(tree, address = TRANSFER_BUFFER) {
     other,
   });
 }
-function marshalTreeCursor(cursor, address = TRANSFER_BUFFER) {
-  C.setValue(address + 0 * SIZE_OF_INT, cursor[0], "i32");
-  C.setValue(address + 1 * SIZE_OF_INT, cursor[1], "i32");
-  C.setValue(address + 2 * SIZE_OF_INT, cursor[2], "i32");
-  C.setValue(address + 3 * SIZE_OF_INT, cursor[3], "i32");
+function marshalTreeCursor({ handles }, address = TRANSFER_BUFFER) {
+  C.setValue(address + 0 * SIZE_OF_INT, handles[0], "i32");
+  C.setValue(address + 1 * SIZE_OF_INT, handles[1], "i32");
+  C.setValue(address + 2 * SIZE_OF_INT, handles[2], "i32");
+  C.setValue(address + 3 * SIZE_OF_INT, handles[3], "i32");
 }
-function unmarshalTreeCursor(cursor) {
-  cursor[0] = C.getValue(TRANSFER_BUFFER + 0 * SIZE_OF_INT, "i32");
-  cursor[1] = C.getValue(TRANSFER_BUFFER + 1 * SIZE_OF_INT, "i32");
-  cursor[2] = C.getValue(TRANSFER_BUFFER + 2 * SIZE_OF_INT, "i32");
-  cursor[3] = C.getValue(TRANSFER_BUFFER + 3 * SIZE_OF_INT, "i32");
+function unmarshalTreeCursor({ handles }) {
+  handles[0] = C.getValue(TRANSFER_BUFFER + 0 * SIZE_OF_INT, "i32");
+  handles[1] = C.getValue(TRANSFER_BUFFER + 1 * SIZE_OF_INT, "i32");
+  handles[2] = C.getValue(TRANSFER_BUFFER + 2 * SIZE_OF_INT, "i32");
+  handles[3] = C.getValue(TRANSFER_BUFFER + 3 * SIZE_OF_INT, "i32");
 }
 function marshalPoint(address, point) {
   C.setValue(address, point.row, "i32");
@@ -1411,6 +1411,7 @@ async function Module2(moduleArg = {}) {
     Module["_ts_language_symbol_name"] = wasmExports2["ts_language_symbol_name"];
     Module["_ts_language_symbol_for_name"] = wasmExports2["ts_language_symbol_for_name"];
     Module["_strncmp"] = wasmExports2["strncmp"];
+    Module["_strlen"] = wasmExports2["strlen"];
     Module["_ts_language_symbol_type"] = wasmExports2["ts_language_symbol_type"];
     Module["_ts_language_field_name_for_id"] = wasmExports2["ts_language_field_name_for_id"];
     Module["_ts_lookahead_iterator_new"] = wasmExports2["ts_lookahead_iterator_new"];
@@ -1569,7 +1570,6 @@ async function Module2(moduleArg = {}) {
     Module["_iswupper"] = wasmExports2["iswupper"];
     Module["_iswxdigit"] = wasmExports2["iswxdigit"];
     Module["_memchr"] = wasmExports2["memchr"];
-    Module["_strlen"] = wasmExports2["strlen"];
     Module["_strcmp"] = wasmExports2["strcmp"];
     Module["_strncat"] = wasmExports2["strncat"];
     Module["_strncpy"] = wasmExports2["strncpy"];
@@ -1857,6 +1857,9 @@ function parsePattern(
     steps.length = 0;
   }
 }
+function indexForByteOffset(source, byteOffset) {
+  return new TextEncoder().encodeInto(source, new Uint8Array(byteOffset)).read;
+}
 var __defProp,
   __name,
   Edit,
@@ -1895,8 +1898,8 @@ var __defProp,
   QueryError,
   finalizer5,
   Query;
-function init_web_tree_sitter_PL55ZHCW() {
-  return (init_web_tree_sitter_PL55ZHCW = __esmMin(() => {
+function init_web_tree_sitter_LO5Z6WEV() {
+  return (init_web_tree_sitter_LO5Z6WEV = __esmMin(() => {
     __defProp = Object.defineProperty;
     __name = (target, value) =>
       __defProp(target, "name", {
@@ -2246,21 +2249,16 @@ function init_web_tree_sitter_PL55ZHCW() {
         return result;
       }
     };
-    finalizer3 = newFinalizer((address) => {
-      C._ts_tree_cursor_delete_wasm(address);
+    finalizer3 = newFinalizer((handles) => {
+      marshalTreeCursor({ handles });
+      C._ts_tree_cursor_delete_wasm(0);
     });
     TreeCursor = class _TreeCursor {
       static {
         __name(this, "TreeCursor");
       }
       /** @internal */
-      [0] = 0;
-      /** @internal */
-      [1] = 0;
-      /** @internal */
-      [2] = 0;
-      /** @internal */
-      [3] = 0;
+      handles = [0, 0, 0, 0];
       /** @internal */
       tree;
       /** @internal */
@@ -2268,21 +2266,20 @@ function init_web_tree_sitter_PL55ZHCW() {
         assertInternal(internal);
         this.tree = tree;
         unmarshalTreeCursor(this);
-        finalizer3?.register(this, this.tree[0], this);
+        finalizer3?.register(this, this.handles, this);
       }
       /** Creates a deep copy of the tree cursor. This allocates new memory. */
       copy() {
-        const copy = new _TreeCursor(INTERNAL, this.tree);
+        marshalTreeCursor(this);
         C._ts_tree_cursor_copy_wasm(this.tree[0]);
-        unmarshalTreeCursor(copy);
-        return copy;
+        return new _TreeCursor(INTERNAL, this.tree);
       }
       /** Delete the tree cursor, freeing its resources. */
       delete() {
         finalizer3?.unregister(this);
         marshalTreeCursor(this);
         C._ts_tree_cursor_delete_wasm(this.tree[0]);
-        this[0] = this[1] = this[2] = 0;
+        this.handles.fill(0);
       }
       /** Get the tree cursor's current {@link Node}. */
       get currentNode() {
@@ -2493,10 +2490,10 @@ function init_web_tree_sitter_PL55ZHCW() {
       }
       /**
        * Move this cursor to the first child of its current node that contains or
-       * starts after the given byte offset.
+       * starts after the given position.
        *
-       * This returns the index of the child node if one was found, and returns
-       * `null` if no such child was found.
+       * This returns `true` if the cursor successfully moved to a child node, and returns
+       * `false` if no such child was found.
        */
       gotoFirstChildForPosition(goalPosition) {
         marshalTreeCursor(this);
@@ -2512,8 +2509,9 @@ function init_web_tree_sitter_PL55ZHCW() {
       reset(node) {
         marshalNode(node);
         marshalTreeCursor(this, TRANSFER_BUFFER + SIZE_OF_NODE);
-        C._ts_tree_cursor_reset_wasm(this.tree[0]);
+        C._ts_tree_cursor_reset_wasm(node.tree[0]);
         unmarshalTreeCursor(this);
+        this.tree = node.tree;
       }
       /**
        * Re-initialize a tree cursor to the same position as another cursor.
@@ -2526,6 +2524,7 @@ function init_web_tree_sitter_PL55ZHCW() {
         marshalTreeCursor(cursor, TRANSFER_BUFFER + SIZE_OF_CURSOR);
         C._ts_tree_cursor_reset_to_wasm(this.tree[0], cursor.tree[0]);
         unmarshalTreeCursor(this);
+        this.tree = cursor.tree;
       }
     };
     Node = class {
@@ -2876,9 +2875,9 @@ function init_web_tree_sitter_PL55ZHCW() {
         if (!Array.isArray(types)) types = [types];
         const symbols = [];
         const typesBySymbol = this.tree.language.types;
-        for (const node_type of types) if (node_type == "ERROR") symbols.push(65535);
         for (let i2 = 0, n = typesBySymbol.length; i2 < n; i2++)
           if (types.includes(typesBySymbol[i2])) symbols.push(i2);
+        if (types.includes("ERROR")) symbols.push(65535);
         const symbolsAddress = C._malloc(SIZE_OF_INT * symbols.length);
         for (let i2 = 0, n = symbols.length; i2 < n; i2++)
           C.setValue(symbolsAddress + i2 * SIZE_OF_INT, symbols[i2], "i32");
@@ -3028,28 +3027,9 @@ function init_web_tree_sitter_PL55ZHCW() {
        * you want to keep and continue to use after an edit.
        */
       edit(edit) {
-        if (this.startIndex >= edit.oldEndIndex) {
-          this.startIndex = edit.newEndIndex + (this.startIndex - edit.oldEndIndex);
-          let subbedPointRow;
-          let subbedPointColumn;
-          if (this.startPosition.row > edit.oldEndPosition.row) {
-            subbedPointRow = this.startPosition.row - edit.oldEndPosition.row;
-            subbedPointColumn = this.startPosition.column;
-          } else {
-            subbedPointRow = 0;
-            subbedPointColumn = this.startPosition.column;
-            if (this.startPosition.column >= edit.oldEndPosition.column)
-              subbedPointColumn = this.startPosition.column - edit.oldEndPosition.column;
-          }
-          if (subbedPointRow > 0) {
-            this.startPosition.row += subbedPointRow;
-            this.startPosition.column = subbedPointColumn;
-          } else this.startPosition.column += subbedPointColumn;
-        } else if (this.startIndex > edit.startIndex) {
-          this.startIndex = edit.newEndIndex;
-          this.startPosition.row = edit.newEndPosition.row;
-          this.startPosition.column = edit.newEndPosition.column;
-        }
+        const { point, index } = edit.editPoint(this.startPosition, this.startIndex);
+        this.startPosition = point;
+        this.startIndex = index;
       }
       /** Get the S-expression representation of this node. */
       toString() {
@@ -3549,6 +3529,7 @@ ${JSON.stringify(symbolNames, null, 2)}`);
     __name(parseIsPredicate, "parseIsPredicate");
     __name(parseSetDirective, "parseSetDirective");
     __name(parsePattern, "parsePattern");
+    __name(indexForByteOffset, "indexForByteOffset");
     finalizer5 = newFinalizer((address) => {
       C._ts_query_delete(address);
     });
@@ -3562,6 +3543,8 @@ ${JSON.stringify(symbolNames, null, 2)}`);
       exceededMatchLimit;
       /** @internal */
       textPredicates;
+      /** @internal */
+      source;
       /** The names of the captures used in the query. */
       captureNames;
       /** The quantifiers of the captures used in the query. */
@@ -3706,6 +3689,7 @@ ${JSON.stringify(symbolNames, null, 2)}`);
         this.captureNames = captureNames;
         this.captureQuantifiers = captureQuantifiers;
         this.textPredicates = textPredicates;
+        this.source = source;
         this.predicates = predicates;
         this.setProperties = setProperties;
         this.assertedProperties = assertedProperties;
@@ -3947,21 +3931,23 @@ ${JSON.stringify(symbolNames, null, 2)}`);
       didExceedMatchLimit() {
         return this.exceededMatchLimit;
       }
-      /** Get the byte offset where the given pattern starts in the query's source. */
+      /** Get the index where the given pattern starts in the query's source. */
       startIndexForPattern(patternIndex) {
         if (patternIndex >= this.predicates.length)
           throw new Error(
             `Pattern index is ${patternIndex} but the pattern count is ${this.predicates.length}`,
           );
-        return C._ts_query_start_byte_for_pattern(this[0], patternIndex);
+        const byteOffset = C._ts_query_start_byte_for_pattern(this[0], patternIndex);
+        return indexForByteOffset(this.source, byteOffset);
       }
-      /** Get the byte offset where the given pattern ends in the query's source. */
+      /** Get the index where the given pattern ends in the query's source. */
       endIndexForPattern(patternIndex) {
         if (patternIndex >= this.predicates.length)
           throw new Error(
             `Pattern index is ${patternIndex} but the pattern count is ${this.predicates.length}`,
           );
-        return C._ts_query_end_byte_for_pattern(this[0], patternIndex);
+        const byteOffset = C._ts_query_end_byte_for_pattern(this[0], patternIndex);
+        return indexForByteOffset(this.source, byteOffset);
       }
       /** Get the number of patterns in the query. */
       patternCount() {
@@ -3980,19 +3966,20 @@ ${JSON.stringify(symbolNames, null, 2)}`);
         return C._ts_query_is_pattern_non_local(this[0], patternIndex) === 1;
       }
       /**
-       * Check if a given step in a query is 'definite'.
+       * Check if the step at the given index in the query's source is 'definite'.
        *
        * A query step is 'definite' if its parent pattern will be guaranteed to
        * match successfully once it reaches the step.
        */
-      isPatternGuaranteedAtStep(byteIndex) {
-        return C._ts_query_is_pattern_guaranteed_at_step(this[0], byteIndex) === 1;
+      isPatternGuaranteedAtStep(index) {
+        const byteOffset = C.lengthBytesUTF8(this.source.slice(0, index));
+        return C._ts_query_is_pattern_guaranteed_at_step(this[0], byteOffset) === 1;
       }
     };
   }))();
 }
 
-init_web_tree_sitter_PL55ZHCW();
+init_web_tree_sitter_LO5Z6WEV();
 export {
   CaptureQuantifier,
   Edit,

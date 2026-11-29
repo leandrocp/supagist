@@ -24,7 +24,7 @@ SOFTWARE.
 
 ---
 
-@lumis-sh/wasm-arduino@0.26.4
+@lumis-sh/wasm-arduino@0.26.5
 MIT License
 
 Copyright (c) 2025 Leandro Pereira
@@ -752,7 +752,7 @@ SOFTWARE.
 
 ---
 
-@lumis-sh/wasm-fortran@0.26.4
+@lumis-sh/wasm-fortran@0.26.5
 MIT License
 
 Copyright (c) 2025 Leandro Pereira
@@ -1012,7 +1012,7 @@ SOFTWARE.
 
 ---
 
-@lumis-sh/wasm-haskell@0.26.4
+@lumis-sh/wasm-haskell@0.26.5
 MIT License
 
 Copyright (c) 2025 Leandro Pereira
@@ -2000,7 +2000,7 @@ SOFTWARE.
 
 ---
 
-@lumis-sh/wasm-ocaml_interface@0.26.5
+@lumis-sh/wasm-ocaml_interface@0.26.6
 MIT License
 
 Copyright (c) 2025 Leandro Pereira
@@ -2234,7 +2234,7 @@ SOFTWARE.
 
 ---
 
-@lumis-sh/wasm-qmljs@0.26.4
+@lumis-sh/wasm-qmljs@0.26.5
 MIT License
 
 Copyright (c) 2025 Leandro Pereira
@@ -2702,7 +2702,7 @@ SOFTWARE.
 
 ---
 
-@lumis-sh/wasm-tlaplus@0.26.1
+@lumis-sh/wasm-tlaplus@0.26.2
 MIT License
 
 Copyright (c) 2025 Leandro Pereira
@@ -2858,7 +2858,7 @@ SOFTWARE.
 
 ---
 
-@lumis-sh/wasm-vhdl@0.26.4
+@lumis-sh/wasm-vhdl@0.26.5
 MIT License
 
 Copyright (c) 2025 Leandro Pereira

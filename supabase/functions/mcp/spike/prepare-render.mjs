@@ -25,7 +25,7 @@ if (process.argv.includes("--assets-only")) {
   process.exit(0);
 }
 for (const [pkg, version] of [
-  ["lumis", "0.10.4"],
+  ["lumis", "0.10.10"],
   ["themes", "0.4.4"],
 ]) {
   const installed = JSON.parse(

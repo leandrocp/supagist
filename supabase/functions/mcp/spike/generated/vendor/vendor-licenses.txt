@@ -1,4 +1,4 @@
-@lumis-sh/lumis@0.10.4
+@lumis-sh/lumis@0.10.10
 MIT License
 
 Copyright (c) 2026 Leandro Pereira
@@ -150,7 +150,7 @@ DEALINGS IN THE SOFTWARE.
 
 ---
 
-semver@7.8.5
+semver@7.8.6
 The ISC License
 
 Copyright (c) Isaac Z. Schlueter and Contributors
