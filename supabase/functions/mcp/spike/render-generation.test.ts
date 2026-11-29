@@ -77,7 +77,7 @@ describe("M0 generated renderer provenance", () => {
   it("ships a local browser-only vendor graph with exact versions and output integrity", async () => {
     const vendor = new URL("./generated/vendor/", import.meta.url);
     const manifest = JSON.parse(readFileSync(new URL("vendor-manifest.json", vendor), "utf8"));
-    expect(manifest.versions["@lumis-sh/lumis"]).toBe("0.10.4");
+    expect(manifest.versions["@lumis-sh/lumis"]).toBe("0.10.10");
     expect(manifest.versions["@lumis-sh/themes"]).toBe("0.4.4");
     expect(manifest.versions["@resvg/resvg-wasm"]).toBeUndefined();
     expect(readdirSync(vendor)).not.toContain("resvg.js");
