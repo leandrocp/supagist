@@ -1,12 +1,12 @@
 {
-  "bundler": "rolldown@1.2.16",
+  "bundler": "rolldown@1.2.19",
   "versions": {
     "@lumis-sh/lumis": "0.10.10",
     "@lumis-sh/themes": "0.4.4",
     "@noble/hashes": "2.4.0",
     "pathe": "2.0.3",
     "semver": "7.8.6",
-    "rolldown": "1.2.16"
+    "rolldown": "1.2.19"
   },
   "sources": {
     "node_modules/@lumis-sh/lumis/dist/angular-LUMSQ3MP.js": "f2bb87e51766fd53f8f08c18faaa3ccaf8b13c1b59b1a453437b989faf6d7130",
@@ -1792,7 +1792,7 @@
     },
     "vendor-licenses.txt": {
       "bytes": 8818,
-      "sha256": "a22483a1cbecd38a15d6896878adc1391b79db7221e995bb765c52840650d2fe"
+      "sha256": "b39175f9096524d6400bea54e106a40d84c6e5045adc242d270cd4136c955643"
     },
     "vhdl-EYFNS6BU-CnfxOu2d.js": {
       "bytes": 497,

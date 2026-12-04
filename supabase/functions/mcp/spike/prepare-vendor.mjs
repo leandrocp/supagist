@@ -19,6 +19,17 @@ const licensePackages = [
 ];
 const banner =
   "/* eslint-disable -- Generated third-party code; see vendor-licenses.txt and vendor-manifest.json. */\n";
+// Rolldown reaches node_modules through vite, so package-lock.json decides its
+// version. Check at import, before prepare-render.mjs writes anything.
+const bundler = JSON.parse(
+  await readFile(new URL("node_modules/rolldown/package.json", root), "utf8"),
+);
+const lockedBundler = JSON.parse(await readFile(new URL("package-lock.json", root), "utf8"))
+  .packages["node_modules/rolldown"]?.version;
+if (bundler.version !== lockedBundler)
+  throw new Error(
+    `Vendor reproduction requires the locked rolldown@${lockedBundler}, but ${bundler.version} is installed; run npm ci`,
+  );
 
 export async function prepareVendor(themeNames) {
   await mkdir(new URL("themes/", vendor), { recursive: true });
@@ -40,11 +51,6 @@ export async function prepareVendor(themeNames) {
       `${name}@${pkg.version}\n${await readFile(new URL(`node_modules/${name}/LICENSE`, root), "utf8")}`,
     );
   }
-  const bundler = JSON.parse(
-    await readFile(new URL("node_modules/rolldown/package.json", root), "utf8"),
-  );
-  if (bundler.version !== "1.2.16")
-    throw new Error("M0 vendor reproduction requires installed rolldown@1.2.16");
 
   const entry = "\0m0-lumis-browser";
   const absolute = (file) =>

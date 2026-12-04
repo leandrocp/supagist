@@ -170,7 +170,7 @@ IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 
 ---
 
-rolldown@1.2.16
+rolldown@1.2.19
 MIT License
 
 Copyright (c) 2024-present VoidZero Inc. & Contributors
