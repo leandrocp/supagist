@@ -23,7 +23,13 @@ describe("Lumis browser bundle", () => {
       expect.arrayContaining([...Object.keys(full), ...Object.keys(extraLanguages)]),
     );
     expect(highlighter.languages).not.toContain("python");
-    expect(highlighter.languages).not.toContain("haskell");
+    expect(highlighter.languages).not.toContain("fsharp");
+  });
+
+  it("only adds languages the bundle leaves out", () => {
+    // The first registration of an id wins, so an extra the bundle also ships
+    // is dead weight; drop it from the extras when a bundle release adds it.
+    expect(Object.keys(extraLanguages).filter((id) => id in full)).toEqual([]);
   });
 
   it("ships compatible language exports for every lazy bundle entry", async () => {
@@ -40,8 +46,9 @@ describe("Lumis browser bundle", () => {
     ["cmake", "project(supagist)"],
     ["elixir", 'IO.puts("hello")'],
     ["markdown", "**bold**"],
-    // Left out of wasm-bundle-full 0.2; registered from its own package.
     ["haskell", 'main = putStrLn "hello"'],
+    // Left out of wasm-bundle-full; registered from its own package.
+    ["fsharp", "let answer = 42"],
   ])("highlights %s with the installed parser", async (language, code) => {
     const highlighter = await clientHighlighterPromise;
     await highlighter.loadLanguage(language);
