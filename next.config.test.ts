@@ -39,7 +39,7 @@ describe("Next.js production security configuration", () => {
     expect(nextConfig.serverExternalPackages).toContain("@lumis-sh/lumis");
     // Bundling them copies every parser into the server output.
     expect(nextConfig.serverExternalPackages).toEqual(
-      expect.arrayContaining(["@lumis-sh/wasm-bundle-full", "@lumis-sh/wasm-haskell"]),
+      expect.arrayContaining(["@lumis-sh/wasm-bundle-full", "@lumis-sh/wasm-fsharp"]),
     );
     expect(nextConfig.outputFileTracingIncludes?.["/\\[snippet\\]"]).toEqual([
       "./node_modules/@lumis-sh/wasm-*/**/*",

@@ -1454,7 +1454,7 @@ SOFTWARE.
 
 ---
 
-@lumis-sh/wasm-julia@0.26.4
+@lumis-sh/wasm-julia@0.26.5
 MIT License
 
 Copyright (c) 2025 Leandro Pereira
@@ -1974,7 +1974,7 @@ SOFTWARE.
 
 ---
 
-@lumis-sh/wasm-ocaml@0.26.5
+@lumis-sh/wasm-ocaml@0.26.6
 MIT License
 
 Copyright (c) 2025 Leandro Pereira
