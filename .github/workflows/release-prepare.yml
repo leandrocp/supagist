@@ -41,7 +41,7 @@ jobs:
           ref: main
           fetch-depth: 0
           token: ${{ secrets.CI_TOKEN || github.token }}
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: 22
       - name: Open, update or close the release pull request
