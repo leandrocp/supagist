@@ -2,7 +2,7 @@
 
 import { n as __esmMin } from "./rolldown-runtime-QN87gb9p.js";
 
-// node_modules/@lumis-sh/lumis/dist/web-tree-sitter-LO5Z6WEV.js
+// node_modules/@lumis-sh/lumis/dist/web-tree-sitter-SRDXGJEB.js
 function assertInternal(x) {
   if (x !== INTERNAL) throw new Error("Illegal constructor");
 }
@@ -622,7 +622,7 @@ async function Module2(moduleArg = {}) {
       newDSO("__main__", 0, wasmImports);
     },
   };
-  var ___heap_base = 82240;
+  var ___heap_base = 82320;
   var alignMemory = /* @__PURE__ */ __name(
     (size, alignment) => Math.ceil(size / alignment) * alignment,
     "alignMemory",
@@ -1151,14 +1151,14 @@ async function Module2(moduleArg = {}) {
     },
     1024,
   );
-  var ___stack_high = 82240;
-  var ___stack_low = 16704;
+  var ___stack_high = 82320;
+  var ___stack_low = 16784;
   var ___stack_pointer = new WebAssembly.Global(
     {
       value: "i32",
       mutable: true,
     },
-    82240,
+    82320,
   );
   var ___table_base = new WebAssembly.Global(
     {
@@ -1773,7 +1773,7 @@ function parseAnyOfPredicate(steps, index, operator, textPredicates) {
     const nodes = [];
     for (const c of captures) if (c.name === captureName) nodes.push(c.node.text);
     if (nodes.length === 0) return !isPositive;
-    return nodes.every((text) => values.includes(text)) === isPositive;
+    return nodes.every((text) => values.includes(text) === isPositive);
   });
 }
 function parseIsPredicate(steps, index, operator, assertedProperties, refutedProperties) {
@@ -1898,8 +1898,8 @@ var __defProp,
   QueryError,
   finalizer5,
   Query;
-function init_web_tree_sitter_LO5Z6WEV() {
-  return (init_web_tree_sitter_LO5Z6WEV = __esmMin(() => {
+function init_web_tree_sitter_SRDXGJEB() {
+  return (init_web_tree_sitter_SRDXGJEB = __esmMin(() => {
     __defProp = Object.defineProperty;
     __name = (target, value) =>
       __defProp(target, "name", {
@@ -3979,7 +3979,7 @@ ${JSON.stringify(symbolNames, null, 2)}`);
   }))();
 }
 
-init_web_tree_sitter_LO5Z6WEV();
+init_web_tree_sitter_SRDXGJEB();
 export {
   CaptureQuantifier,
   Edit,

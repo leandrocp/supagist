@@ -1,9 +1,9 @@
 {
   "bundler": "rolldown@1.2.19",
   "versions": {
-    "@lumis-sh/lumis": "0.10.10",
+    "@lumis-sh/lumis": "0.10.13",
     "@lumis-sh/themes": "0.4.4",
-    "@noble/hashes": "2.4.0",
+    "@noble/hashes": "2.5.0",
     "pathe": "2.0.3",
     "semver": "7.8.6",
     "rolldown": "1.2.19"
@@ -19,11 +19,11 @@
     "node_modules/@lumis-sh/lumis/dist/c-OQGCVSAJ.js": "e8a36f0cd2dbef6632d609c2c27fe126b0b1f666e3668daf6e4b44ba0ba19be8",
     "node_modules/@lumis-sh/lumis/dist/caddy-NVMIUV2O.js": "bb8af70f6ac8d4a9f7c5c6189a3f9e53b8aba41c4f9a55a4abd38aa27db8d002",
     "node_modules/@lumis-sh/lumis/dist/carve-FTE72PVH.js": "de8f4e5961f13145f0ec9f2bcabb2a13c77a98af292cb2cb90b189553b5ee5de",
-    "node_modules/@lumis-sh/lumis/dist/chunk-2BOPLVCI.js": "cb059d8ba3c61846e88a2e9e17d44f872c5bcf7b6d003bdf67bf5496d16e8742",
-    "node_modules/@lumis-sh/lumis/dist/chunk-AFN2USQX.js": "e41de5d418a92a2be206b2763345566dec6e522e2fcca3d947833bd7f7740c33",
-    "node_modules/@lumis-sh/lumis/dist/chunk-EZKTPMKR.js": "3d6bba631bdd756f1123fd04cc699c575d6fbbb8c5243ac4bed8b796057574e1",
-    "node_modules/@lumis-sh/lumis/dist/chunk-MUEI6QIS.js": "5efb3673fa9ba545ac374e49c0eb5ad94691ca1237c02ad0b8bca061bcfed571",
-    "node_modules/@lumis-sh/lumis/dist/chunk-W4TXQI2M.js": "96b3f3ecb9316843ee2237be5da6fdaac4db435d646ebf293197bc495a6c685f",
+    "node_modules/@lumis-sh/lumis/dist/chunk-6EZ4U4JR.js": "6c5f0ed2f226d430d6c619e668995f1e9966ef422a296e45869cc4fb85c743a0",
+    "node_modules/@lumis-sh/lumis/dist/chunk-OZKMMIRD.js": "5c380f3799f9f40501ff6515c65aeea4e376b27d0d7c42fca9747dc39952ccbd",
+    "node_modules/@lumis-sh/lumis/dist/chunk-PB6BAAIB.js": "01ef65fefa473eb81c6e1286b4a028d76ff3e562a44e485a7cc25656f740fbe2",
+    "node_modules/@lumis-sh/lumis/dist/chunk-Q7FDJF4D.js": "971a39788f0a60ea30d72a83c1f07efe3c05e0c3075b647ee2b82cd2a15ce1e4",
+    "node_modules/@lumis-sh/lumis/dist/chunk-WRKZORBJ.js": "74368d462f6712cbfc08e7765ac9bf5b6e39442d655f77088ce4f54ecd60f3d4",
     "node_modules/@lumis-sh/lumis/dist/clojure-AHIHD7HX.js": "40b02206baeb16bcf20119e68732785c83c355600d5fa72652e46fb3edd00c12",
     "node_modules/@lumis-sh/lumis/dist/cmake-XANSKN54.js": "20e1e06f676f65dab3f5c9f9364c434c930fbbcb5b7b7c0a8cd0cc34af9197db",
     "node_modules/@lumis-sh/lumis/dist/comment-ZAH33WUA.js": "6d8e9ee64dc5f5eb07ddf6538d8e90d0c369e36eb2e4a5e6842bcf28faca7650",
@@ -45,7 +45,7 @@
     "node_modules/@lumis-sh/lumis/dist/erb-4HKISYXT.js": "a963d5aa32a3a903dd3fbe0de896a572710c303b27496270d981837b8ee28674",
     "node_modules/@lumis-sh/lumis/dist/erlang-WWPB5VBS.js": "9ac4762fabfd9e7556bb579338bff0961553677d818d1ba6d984e87e3acf74a4",
     "node_modules/@lumis-sh/lumis/dist/fish-HP6FILVH.js": "012bea2bd31c4d40c70788112e0f64156bb553b505a12b5d453ff951bc35285d",
-    "node_modules/@lumis-sh/lumis/dist/formatters.js": "1cae1f3dee06de3602526e567835a81391d7d952f87e5f43e89ebe2e72ae82cc",
+    "node_modules/@lumis-sh/lumis/dist/formatters.js": "44e9c18c00dddaa447c927c3cc175f0930e328d9071570a1d5ab49d2ada86cd6",
     "node_modules/@lumis-sh/lumis/dist/fortran-CXP5RCIK.js": "5083bb9cbf7e86477f048a65d0c4ba63443bb56e6a3fc49457f310087362b384",
     "node_modules/@lumis-sh/lumis/dist/fsharp-Y3YQYASJ.js": "ce3ef28738d7b9b5ae001dc284d78a33c500373c3a5d8683bfe412b8f6f6403e",
     "node_modules/@lumis-sh/lumis/dist/gitattributes-G2IIBENZ.js": "f99252e66b08ca1bcd6b3034add1778c9a5d4735b539004becd442296a34b07f",
@@ -84,6 +84,7 @@
     "node_modules/@lumis-sh/lumis/dist/lua-4WSYPPG7.js": "d89e9681b095d4adb753c522905197dfba0aa4d07e0552acd7e6f2c50fed2239",
     "node_modules/@lumis-sh/lumis/dist/luadoc-6YOBHN7P.js": "e07c430393f911060aa22e1d228a35349a9deaf698d89b441b7dfdb0525dc92e",
     "node_modules/@lumis-sh/lumis/dist/make-HCOPZBEJ.js": "7c20cb7b2ffb25c92305a8eb8f1a7d4e729fd09cfd5a759b44dbd77e199227f8",
+    "node_modules/@lumis-sh/lumis/dist/man-4QGQJHTF.js": "fa3a0175f51223da816115727dddf6191693db6f558a768f7c566f233cfd94d9",
     "node_modules/@lumis-sh/lumis/dist/markdown_inline-YT3DBTCO.js": "cfe6bbf1a0006c03e62d1e60d774ee8cecbd8fe1e87f7b0d96b6fc5f40d8e8aa",
     "node_modules/@lumis-sh/lumis/dist/markdown-CEDSJSUR.js": "7fce0524a3744ae8ff6118269794a49af709983898f2c5ca7a544f6a8daac7d6",
     "node_modules/@lumis-sh/lumis/dist/matlab-IOADLZRD.js": "dba4afe9c47e306daca762c05c333639d9225dd75b6f1dde721d2170f0525988",
@@ -134,7 +135,7 @@
     "node_modules/@lumis-sh/lumis/dist/vim-BUV5GTKR.js": "62485d907e1b2a40ce7c2b8d56516d30dfd7421ae119d0731a17a6a4c3dd4875",
     "node_modules/@lumis-sh/lumis/dist/vue-3MP5VBJJ.js": "d9e46eaecde9a7a5f18952c56d74f2523833b0b1d4ed585e58ff4e638b232d2a",
     "node_modules/@lumis-sh/lumis/dist/wat-OFKFALAW.js": "fcd2fc6b441e9888b1943235919e388bc8c54cd7233abf9e35ff4be4885be8c6",
-    "node_modules/@lumis-sh/lumis/dist/web-tree-sitter-LO5Z6WEV.js": "830988a4b03fbb6eb5be6f4a7d0dadbe1a85df761eace0d35e2be67bf53e7d9a",
+    "node_modules/@lumis-sh/lumis/dist/web-tree-sitter-SRDXGJEB.js": "7cf9d3640ae4a02d0d514497ab3ce215d6c3a1286ef552512b90850ce3b1fd56",
     "node_modules/@lumis-sh/lumis/dist/wgsl-TIK6KIBL.js": "ae9e9d329206caeb704ec0e29dead06dcd7972c67c4238b497b3ca50295807d2",
     "node_modules/@lumis-sh/lumis/dist/xml-6P2JJ7PD.js": "de7df5f3361f2ab67dfcf94be170d63fd56c38e683294d2a0b9800dc860029b6",
     "node_modules/@lumis-sh/lumis/dist/yaml-CY2IEJKR.js": "9e00c1b390e51dcf8bafcba6e4f0f53a5f576374377fca2f56c518c5c0f41e20",
@@ -371,10 +372,10 @@
     "node_modules/@lumis-sh/themes/dist/themes/zenwritten_dark.js": "891b17ffb4d8d33465782e14dd12035bcdbd2314e9ef3aa2d465588d90c850de",
     "node_modules/@lumis-sh/themes/dist/themes/zenwritten_light.js": "42f9ca08f64a792de5f0ffad0d6556b59286c14c4ef10696e2cde8c308f29a3c",
     "node_modules/@lumis-sh/themes/dist/themes/zephyr_dark.js": "73f96f585e3ef8c132eff48055d15ac62ecaa13685084e90e8678d1f2c533c3e",
-    "node_modules/@noble/hashes/_md.js": "60cf3010fda89e3e4d3f0e7ff1ce249e9c467f34b4fd41b6fd6101d9f69be763",
-    "node_modules/@noble/hashes/_u64.js": "b09da8c07fe8187c07649494cdb7cd0bcf13df90b506a9473d19e4d5f8c2e102",
-    "node_modules/@noble/hashes/sha2.js": "471746bba6ec4c6238ca41358d1d3b40b6ff31cf3363f0b4d550c649c1a8e83b",
-    "node_modules/@noble/hashes/utils.js": "037ad49adb78168b6b699598fd33f85f7877456b1d28b4d032e2a1a16807947c",
+    "node_modules/@noble/hashes/_md.js": "42e514786ef8c7f68c07c9c421a3163541106fd1bec17b97ca3237335cce1807",
+    "node_modules/@noble/hashes/_u64.js": "7d77cd3ac53dff972d8b1287c179a704c073f1699c9b9ecb701bec6d37d29c04",
+    "node_modules/@noble/hashes/sha2.js": "795faf0867cf58ba80587d2b0e717228c75522b45fed04859745e0e5dec69ee6",
+    "node_modules/@noble/hashes/utils.js": "5b3845842f4fb7c85cf33eb1071ed1d8db73a7405a72e17223c1d74b6e78f212",
     "node_modules/pathe/dist/shared/pathe.M-eThtNZ.mjs": "5a087c7848e128640d114aac23965f9fe73dce651a1e4c307f399dc72800afbc",
     "node_modules/semver/classes/comparator.js": "054202956430d63d5ff4599fae09760ce465b489e4f0b5ef5ce7cc7ac21157ac",
     "node_modules/semver/classes/range.js": "301811a48b055bb62a0c49240c64cc0b701cb926b67c425758df45920ff985dc",
@@ -671,12 +672,16 @@
       "sha256": "3ffb05036a0e99ad76ff3e2c2866e5acb3e07e2953b1f34ebcceb85ca1a6fd47"
     },
     "lumis.js": {
-      "bytes": 594954,
-      "sha256": "7e11eed9600ddb1608016fd89b2665dac5d9f3f4c0ef38aa0ff05baaf2dfd8a4"
+      "bytes": 600972,
+      "sha256": "14e589fe0a31eace6ce32ade4d38eff8162c1e9f6cf70403745cc616b4296454"
     },
     "make-HCOPZBEJ-oMPteOVU.js": {
       "bytes": 497,
       "sha256": "10ef08782a92aba10dc6517906f5783ec3eaf9f1715098c35eb0887aab367629"
+    },
+    "man-4QGQJHTF-I0a2n7Tx.js": {
+      "bytes": 497,
+      "sha256": "e890a31108f191e60d727746386d91566908ed2252c9a632c790cb9d3100c27c"
     },
     "markdown-CEDSJSUR-CAwFAmKI.js": {
       "bytes": 533,
@@ -1792,7 +1797,7 @@
     },
     "vendor-licenses.txt": {
       "bytes": 8818,
-      "sha256": "b39175f9096524d6400bea54e106a40d84c6e5045adc242d270cd4136c955643"
+      "sha256": "81a4829287bcd5a287ad217994c3aef1017d8d4fb3007ee7df38c7d4df1fd915"
     },
     "vhdl-EYFNS6BU-CnfxOu2d.js": {
       "bytes": 497,
@@ -1810,9 +1815,9 @@
       "bytes": 509,
       "sha256": "985dde01de003a2c4fdf72de210f008b3fdad69abe7c643c4c9003211b16111e"
     },
-    "web-tree-sitter-LO5Z6WEV-COiEA55c.js": {
+    "web-tree-sitter-SRDXGJEB-nwXop1t3.js": {
       "bytes": 152085,
-      "sha256": "e71d8edb08144459f0f571a51dd1412e9770fc11d35275342030bfb6ba4cab6b"
+      "sha256": "904e1b3fb5ccc2387b78e12148826917ff8136715156549cb8f220fc18af20d1"
     },
     "wgsl-TIK6KIBL-86AYtCHe.js": {
       "bytes": 497,

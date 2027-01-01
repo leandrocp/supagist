@@ -440,7 +440,7 @@ SOFTWARE.
 
 ---
 
-@lumis-sh/wasm-d@0.26.4
+@lumis-sh/wasm-d@0.26.5
 MIT License
 
 Copyright (c) 2025 Leandro Pereira
@@ -778,7 +778,7 @@ SOFTWARE.
 
 ---
 
-@lumis-sh/wasm-fsharp@0.26.9
+@lumis-sh/wasm-fsharp@0.26.11
 MIT License
 
 Copyright (c) 2025 Leandro Pereira
