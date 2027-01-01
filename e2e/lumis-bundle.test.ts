@@ -75,6 +75,7 @@ const samples: Record<string, [code: string, token: string]> = {
   lua: ["local answer = 42", "local"],
   luadoc: ["@param name string", "@param"],
   make: ["all:\n\techo hello", "all"],
+  man: ["NAME\n       ls - list directory contents", "NAME"],
   matlab: ["function answer = hello()\n answer = 42;\nend", "function"],
   mdx: ["**bold**", "**bold**"],
   mermaid: ["flowchart LR\n A --> B", "flowchart"],
