@@ -1,4 +1,4 @@
-@lumis-sh/lumis@0.10.10
+@lumis-sh/lumis@0.10.13
 MIT License
 
 Copyright (c) 2026 Leandro Pereira
@@ -50,7 +50,7 @@ SOFTWARE.
 
 ---
 
-@noble/hashes@2.4.0
+@noble/hashes@2.5.0
 The MIT License (MIT)
 
 Copyright (c) 2022 Paul Miller (https://paulmillr.com)
